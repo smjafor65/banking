@@ -1,0 +1,24 @@
+HTTrack3.49-2+htsswf+htsjava launched on Wed, 24 Sep 2025 13:09:06 at https://dolab-html.vercel.app/index.html +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +https://dolab-html.vercel.app/index.html
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F  -%F  -%l "en, *" https://dolab-html.vercel.app/index.html -O1 "E:\xampp\htdocs\bank management\bank management" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +https://dolab-html.vercel.app/index.html )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+13:12:13	Error: 	"Not Found" (404) at link https://dolab-html.vercel.app/images/body/12.jpg (from https://dolab-html.vercel.app/css/style.css)
+13:12:13	Error: 	"Not Found" (404) at link https://dolab-html.vercel.app/images/svg/cd-arrow.svg (from https://dolab-html.vercel.app/css/style.css)
+13:12:13	Error: 	"Not Found" (404) at link https://dolab-html.vercel.app/images/1.jpg (from https://dolab-html.vercel.app/css/style.css)
+13:12:20	Error: 	"Not Found" (404) at link https://dolab-html.vercel.app/food.html (from https://dolab-html.vercel.app/chart-peity.html)
+13:12:20	Error: 	"Not Found" (404) at link https://dolab.dexignlab.com/xhtml/social-image.png (from https://dolab-html.vercel.app/ui-list-group.html)
+13:12:23	Error: 	"Not Found" (404) at link https://dolab-html.vercel.app/vendor/dlabnav/dlabnav.min.js (from https://dolab-html.vercel.app/page-lock-screen.html)
+13:12:23	Error: 	"Not Found" (404) at link https://dolab-html.vercel.app/ajax/images/profile/small/pic1.jpg (from https://dolab-html.vercel.app/ajax/recentactivity.html)
+13:12:23	Error: 	"Not Found" (404) at link https://dolab-html.vercel.app/ajax/app-profile.html (from https://dolab-html.vercel.app/ajax/recentactivity.html)
+13:12:25	Error: 	"Not Found" (404) at link https://dolab-html.vercel.app/icons/flaticon-1/font/flaticon.woff?4edcaa80cc3cba62a820b7d6fbfb9e36 (from https://dolab-html.vercel.app/icons/flaticon-1/font/flaticon-1.css)
+13:12:25	Error: 	"Not Found" (404) at link https://dolab-html.vercel.app/icons/flaticon-1/font/flaticon.woff2?4edcaa80cc3cba62a820b7d6fbfb9e36 (from https://dolab-html.vercel.app/icons/flaticon-1/font/flaticon-1.css)
+13:12:25	Error: 	"Not Found" (404) at link https://dolab-html.vercel.app/icons/flaticon-1/font/flaticon.eot?4edcaa80cc3cba62a820b7d6fbfb9e36 (from https://dolab-html.vercel.app/icons/flaticon-1/font/flaticon-1.css)
+13:12:25	Error: 	"Not Found" (404) at link https://dolab-html.vercel.app/icons/flaticon-1/font/flaticon.svg?4edcaa80cc3cba62a820b7d6fbfb9e36 (from https://dolab-html.vercel.app/icons/flaticon-1/font/flaticon-1.css)
+13:12:25	Warning: 	Warning: store application/octet-stream without scan: E:/xampp/htdocs/bank management/bank management/dolab-html.vercel.app/icons/icomoon/fonts/icomoon.svg
+
+HTTrack Website Copier/3.49-2 mirror complete in 3 minutes 19 seconds : 368 links scanned, 355 files written (32216927 bytes overall) [13986695 bytes received at 70284 bytes/sec], 25848729 bytes transferred using HTTP compression in 243 files, ratio 28%, 1.0 requests per connection
+(12 errors, 1 warnings, 0 messages)
